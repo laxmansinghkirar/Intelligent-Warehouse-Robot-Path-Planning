@@ -4,9 +4,6 @@ A grid-based path-planning project that compares **Ant Colony Optimization
 (ACO)** with **A* Search** for a warehouse robot that moves in four directions
 and must avoid static obstacles.
 
-🖥️ Dashboard Preview
-dashboard.png
-
 The project is implemented in phases so each part can be tested independently.
 
 ## Current implementation
